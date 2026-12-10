@@ -110,7 +110,7 @@ def render_all(model_param, opti_param, pipe_param):
 
                     spectrumSamples[i * brdf_resolution + j][k] = img.mean()
 
-    # # visualize specturm intensity with normalization
+    # # visualize spectrum intensity with normalization
     # for i in range(spectrum.SPECTRUM_SAMPLES):
     #     lam=(i + 0.5) / spectrum.SPECTRUM_SAMPLES * (0.68 - 0.42) + 0.42
     #     pred=spectrumSamples[:,i].reshape(brdf_resolution,brdf_resolution)
@@ -123,7 +123,7 @@ def render_all(model_param, opti_param, pipe_param):
     cv2.imwrite(output_path + "scale=" + str(scale) + "_render.exr", np.asarray(img))
     cv2.imwrite(output_path + "scale=" + str(scale) + "_render_gamma.exr", np.power(np.asarray(img), 1 / 2.2))
 
-    # visualize specturm intensity with color
+    # visualize spectrum intensity with color
     spectrumSamples = spectrumSamples / spectrumSamples.max() * 2
     for k in range(spectrum.SPECTRUM_SAMPLES):
         lam = (k + 0.5) / spectrum.SPECTRUM_SAMPLES * (0.68 - 0.42) + 0.42

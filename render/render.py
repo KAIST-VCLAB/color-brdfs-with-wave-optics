@@ -75,7 +75,7 @@ def render_cuda(
         imgW * pixel_size + 2 * padding,
     )
 
-    # calculate ceofficient
+    # calculate coefficient
     if pipe_param.C1 == "Kirchhoff":
         oDotN = omega_o[:, :, 2]
         iDotN = omega_i[:, :, 2]

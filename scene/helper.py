@@ -42,7 +42,7 @@ def cnis(x):
     return torch.cat([torch.cos(x).reshape(-1, 1), -torch.sin(x).reshape(-1, 1)], dim=1)
 
 
-# camplex multiply
+# complex multiply
 # x: (,,2) y: (,,2)
 def complex_mul(x, y):
     shape = x.shape

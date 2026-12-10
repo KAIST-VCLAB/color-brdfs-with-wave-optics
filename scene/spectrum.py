@@ -28,7 +28,7 @@ class Spectrum:
         self.CIE_Y = torch.tensor(self.CIE_Y, device=device)
         self.CIE_Z = torch.tensor(self.CIE_Z, device=device)
 
-    # init CIE coeffecient
+    # init CIE coefficient
     def SpectrumInit(self, material):
         for i in range(self.SPECTRUM_SAMPLES):
             lamb = (float(i) + 0.5) / self.SPECTRUM_SAMPLES * (0.68 - 0.42) + 0.42
@@ -157,7 +157,7 @@ class Spectrum:
         b = 0.055648 * CIE_X + -0.204043 * CIE_Y + 1.057311 * CIE_Z
         return r, g, b
 
-    # spcetrum coeffecient provided by Linqi Yan[2016]
+    # spectrum coefficient provided by Linqi Yan[2016]
     def Init_coeff(self):
         self.CIE_wavelengths = np.asarray([
             360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373,

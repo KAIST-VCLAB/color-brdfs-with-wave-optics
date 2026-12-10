@@ -44,7 +44,7 @@ conda env create -f env.yml
 conda activate rgs_cuda
 pip install ./CUDA_modules/GaborRenderCUDA --no-build-isolation
 ```
-The evironment is tested on cuda 12.8. Please make sure the pytorch cuda version matches the cuda version on your machine.
+The environment is tested on cuda 12.8. Please make sure the pytorch cuda version matches the cuda version on your machine.
 
 ### Usage
 
@@ -82,7 +82,7 @@ To get the heightmaps sent to fabrication machine, comment out line 81 to line 1
 
 #### Data
 
-All trained model is listed in './output/'
+All trained models are listed in './output/'
 
 ## Citation
 
@@ -99,4 +99,4 @@ Cite as below if you find this repository is helpful to your project:
 
 ## Acknowledgments
 
-We have intensively borrow codes from [gaussian splatting](https://github.com/graphdeco-inria/gaussian-splatting) and [gabor splatting](https://github.com/skywolf829/GaborSplatting). Many thanks to the authors for sharing their codes.
+We have intensively borrowed code from [gaussian splatting](https://github.com/graphdeco-inria/gaussian-splatting) and [gabor splatting](https://github.com/skywolf829/GaborSplatting). Many thanks to the authors for sharing their codes.

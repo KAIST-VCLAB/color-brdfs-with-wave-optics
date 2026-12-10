@@ -65,8 +65,8 @@ class PipelineParams(ParamGroup):
         # apply to both hmap and position query
         self.render_scale = 1
 
-        # render spectrum or single_wavelenth
-        # if single_wavelenth, need lambda
+        # render spectrum or single wavelength
+        # if single wavelength, need lambda
         self.render_type = "spectrum"
         self.lam = 0.5
 

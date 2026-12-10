@@ -238,7 +238,7 @@ def train(model_param, opti_param, pipe_param):
                         np.asarray(omega_i), np.asarray(omega_o), pipe_param.iri_range)
         gt = torch.pow(gt, 1 / pipe_param.gt_gamma)
 
-        # calculat pred (rendered)
+        # calculate pred (rendered)
         rendered = hmap.scale * render(
             torch.tensor(omega_i, device="cuda", dtype=torch.float32) * distance,
             torch.tensor(omega_o, device="cuda", dtype=torch.float32) * distance,

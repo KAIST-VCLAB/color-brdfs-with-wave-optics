@@ -421,7 +421,7 @@ __global__ void gabor_render_backward_cuda_kernel(
                 da_temp.x+=dL_du_mut_va*pos.x;
                 da_temp.y+=dL_du_mut_va*pos.y;
                 
-                // caculate the grad of the gaussian term branch
+                // calculate the grad of the gaussian term branch
                 float dL_dgaussian_term=dL_dA.x*complex_term.x+dL_dA.y*complex_term.y;
                 dScale_temp+=dL_dgaussian_term*gaussian_term*2.0f*s*(-2.0f*PI*PI*v_plus_a_square);
                 da_temp.x+=dL_dgaussian_term*gaussian_term*2.0f*(gabor_a[2*real_query_index]+query_point_psi[j][0])*(-2.0f*PI*PI*s*s);
@@ -639,7 +639,7 @@ std::vector<torch::Tensor> gabor_render_forward_cuda(
     // cumulative_gaussians_per_block and cumulative_query_points_per_block are the
     // indices for which block 0->1 (so each thread block knows where to stop)
 
-    // Finally evaluate results such that query points only evaulate with gaussians
+    // Finally evaluate results such that query points only evaluate with gaussians
     // within the block.
     dim3 numBlocks (16, 16);
     gabor_render_forward_cuda_kernel<<<numBlocks, FORWARD_NUM_THREADS>>>(
